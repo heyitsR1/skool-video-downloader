@@ -10,10 +10,10 @@ importScripts('bulk.js', 'detectors.js', 'buildConfig.js');
 
 const WORKER_URL = 'https://skool-dl-license.aarohan567.workers.dev';
 
-// Problem reports go to the shared tailsgate reports Worker (the same one the
-// Whop downloader uses), tagged with a product field so they land in one admin
-// dashboard. Primary is this product's own domain proxy (some ISPs/antivirus
-// block *.workers.dev); the workers.dev URL is the fallback.
+// Problem reports go to the shared tailsgate reports Worker, tagged with a
+// product field so they land in one admin dashboard. Primary is this product's
+// own domain proxy (some ISPs/antivirus block *.workers.dev); the workers.dev
+// URL is the fallback.
 const REPORT_API_BASES = [
   'https://skoolvideodownload.com/api/license',
   'https://whop-dl-license.aarohan567.workers.dev'

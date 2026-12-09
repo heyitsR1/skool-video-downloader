@@ -624,7 +624,7 @@ async function initUpdateBanner() {
 }
 
 // ── Problem reporting ─────────────────────────────────────────────────────────
-// One-click error reports, mirroring the Whop downloader: the error box grows a
+// One-click error reports: the error box grows a
 // "Report this error" button, the footer has a standing "Report a problem"
 // link, and nothing is sent until the user reviews the consent modal and hits
 // Send. The background collects diagnostics and POSTs to the reports Worker;
